@@ -1,0 +1,6 @@
+﻿<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="com.taier.taiershor.plugin.flutter_volcengine_plugin">
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+</manifest>
